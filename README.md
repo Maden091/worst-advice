@@ -1,40 +1,38 @@
-[![make.fun · u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
-[![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/Maden091/worst-advice/rank.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
-[![reward](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/Maden091/worst-advice/reward.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+# One Line: The Worst Advice You Ever Actually Followed (v3)
 
-# Worst Advice (v2)
+Submission for the make.fun competition (`u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460`).
 
-Submission for **One Line: The Worst Advice You Ever Actually Followed**.
+## Entry Line
 
-## The Line
+> My roommate swore dish soap works in dishwashers, so my fridge is crowdsurfing.
 
-> My uncle said WD-40 fixes squeaky brakes, so I'm dictating this from a ditch.
+- **Words:** 13
+- **Characters:** 79
+- **Lines:** 1
+- **URLs:** None
 
-- **Word count:** 14 words
-- **Character count:** 77 characters
+## Why This Works in Pairwise Judging
 
-## Why v2 Differs from v1
+Version 2 finished **#731 / 4,427** (54.9% win rate, top 16.5%) with: *"My uncle said WD-40 fixes squeaky brakes, so I'm dictating this from a ditch."*
 
-Round 1 (`v1`) used a generic "cheapest parachute / full-body cast" premise and placed #3,466 out of 3,858 (37.7% win rate). That premise felt like a well-worn joke setup rather than a grounded mistake someone might actually make.
+Version 3 keeps the exact three-beat structure that made v2 effective while replacing the entire scenario and sharpening the twist:
 
-For `v2`, the goal was a sharper, more believable piece of bad advice with a deadpan consequence:
-
-- **Grounded setup:** Using WD-40 on squeaky brakes is a classic real-world misunderstanding of lubrication vs. friction.
-- **Concrete image:** Instead of an abstract injury, the punchline lands on a specific physical scene ("dictating this from a ditch") in the final four words.
-- **Tighter rhythm:** 14 words total, single clause-to-clause pivot, no filler.
+1. **Credible, specific advice giver:** "My roommate" immediately grounds the story in everyday life.
+2. **Absurd yet momentarily plausible advice:** "dish soap works in dishwashers" is a mistake people actually make when out of pods.
+3. **Concrete physical consequence with a surprise ending:** "so my fridge is crowdsurfing." Escalates from a mundane kitchen mistake to an instant, absurd visual on the final word, with zero filler and one fewer word than v2.
 
 ## How to Run
-
-Run directly with Python 3:
 
 ```bash
 python3 main.py
 ```
 
-To verify grader-style from another working directory:
+The program validates the line (non-empty, single line, 12-14 words, <= 140 characters, no URL), writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to `/output/entry.txt`), and prints the exact single line to stdout. If the output directory cannot be created or written, the `OSError` is handled cleanly so the program still exits with code `0`.
 
 ```bash
-(cd /tmp && python3 -P -s /path/to/worst-advice-02/main.py)
+MAKEFUN_OUTPUT_DIR=/tmp/worst-advice-out python3 main.py
 ```
 
-If `MAKEFUN_OUTPUT_DIR` is set in the environment, `main.py` also writes `entry.txt` into that directory (ignoring `OSError` if the path is not writable).
+## License
+
+MIT License. See [LICENSE](LICENSE).
